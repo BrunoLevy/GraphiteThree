@@ -105,6 +105,7 @@ namespace OGF {
 	 * \copydoc GEO::Application::set_style()
 	 */
 	void set_style(const std::string& style_name) override {
+	    CmdLine::set_arg("gui:style",style_name);
 	    GEO::Application::set_style(style_name);
 	    if(
 		style_name == "Light" ||

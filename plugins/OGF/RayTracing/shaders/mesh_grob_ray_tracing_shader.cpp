@@ -127,11 +127,11 @@ namespace OGF {
 		points_vec4_[4*c+2] = float(p.z);
 		points_vec4_[4*c+3] = 0.0f;
 	    }
-	    impl_.Build( // or BuildHQ
+	    impl_.BuildHQ( // or BuildHQ
 		(tinybvh::bvhvec4*)(points_vec4_.data()),
 		M.facets.nb()
 	    );
-	    // impl_.optimize();
+	    impl_.Optimize(25,8);
 	}
 
 	/**
